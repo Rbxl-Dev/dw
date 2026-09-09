@@ -1,0 +1,14 @@
+api.bitsproxy.com / apis.bitsproxy.com -> proxying to apis.bitsproxy.dev; (.bitsproxy.com deprecated do not rely on this no more)
+
+> apis.bitsproxy.dev
+endpoints (by router):
+  -  DELETE : apis.bitsproxy.dev/assets/{assetId}
+  
+  -  POST : apis.bitsproxy.dev/assets/get-asset-details
+  -  POST : apis.bitsproxy.dev/assets/{assetId}/report
+  -  POST : apis.bitsproxy.dev/assets/{assetId}/save
+  
+  -  GET : apis.bitsproxy.dev/assets
+  -  GET : apis.bitsproxy.dev/assets/{assetId}
+  -  GET : apis.bitsproxy.dev/assets/{assetId}/content
+  -  GET : apis.bitsproxy.dev/assets/{assetId}/version
